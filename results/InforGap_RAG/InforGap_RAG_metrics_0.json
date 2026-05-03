@@ -1,0 +1,9 @@
+{
+  "method": "InforGap_RAG",
+  "samples": 500,
+  "average_em": 0.298,
+  "avg_llm_calls": 8.932,
+  "avg_f1": 0.41423801549095685,
+  "avg_recall": 0.4450000000000001,
+  "avg_precision": 0.4283363667852284
+}
